@@ -1,14 +1,9 @@
 
-## Internship Task
-
-This project was developed as part of an internship assignment. The goal was to build a modern Flutter application that scans QR codes, detects URLs, and maintains a local scan history, using best practices in state management (GetX) and UI design. The app demonstrates skills in:
-- Flutter app architecture and UI
-- State management with GetX
-- Camera and QR code integration
-- Local data persistence
-- URL handling and platform integration
-
 # QR Scanner App
+
+## Task
+
+This project is a QR Code Scanner app built with Flutter. It demonstrates the use of camera integration, QR code scanning, state management with GetX, persistent scan history, and a modern user interface.
 
 A simple, fast, and user-friendly Flutter app for scanning QR codes, detecting URLs, and keeping a local history of your scans. Built with GetX for state management and using the `mobile_scanner` package for camera access.
 
